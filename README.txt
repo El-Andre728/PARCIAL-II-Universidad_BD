@@ -1,0 +1,5 @@
+Conexión a base de datos
+Para conectar el programa a PostgreSQL se utilizó la librería libpq-fe.h. La conexión se establece mediante una cadena que contiene el nombre de usuario, la contraseña y el nombre de la base de datos. Si la conexión falla, el programa muestra un mensaje de error y se termina sin continuar.
+Funcionamiento del menú y estructura del código
+El código está organizado bajo el esquema Modelo-Vista-Controlador (MVC). Primero se definen los structs con los campos de cada tabla, luego se implementan las funciones CRUD de cada módulo que ejecutan los queries directamente en la base de datos. El controlador centraliza la lógica, recibe los datos del repositorio y se los pasa a la vista. La vista se encarga únicamente de mostrar la información y pedir datos al usuario. El menú principal conecta todo, llamando únicamente a las funciones de control de cada módulo.
+Se implementaron dos validaciones de entrada: pedirEntero que rechaza cualquier valor que no sea numérico, y pedirTexto que evita que se ingresen campos vacíos. Además se validó que no se pueda asignar el mismo curso dos veces a un alumno, y que cada alumno tenga máximo una sección activa.

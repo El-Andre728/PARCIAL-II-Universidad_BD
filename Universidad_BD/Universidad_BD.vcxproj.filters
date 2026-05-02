@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="db">
+      <UniqueIdentifier>{e4247196-b383-4c58-9bdf-a6b0f7c75ad1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modelo">
+      <UniqueIdentifier>{9392e1b0-7cf4-4bef-8848-c114e440e190}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositorio">
+      <UniqueIdentifier>{813eca5d-0f4a-4891-bace-f1bac95a0594}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista">
+      <UniqueIdentifier>{be625c0b-0093-4cff-afbd-749b57ca7497}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador">
+      <UniqueIdentifier>{d4cfabef-098b-4700-82c4-f1964e741958}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador\Alumno_control">
+      <UniqueIdentifier>{4635ce97-ad48-48f9-adcc-2964071c9d0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador\AlumnoCurso_control">
+      <UniqueIdentifier>{e2d19cd7-d5af-45ee-8dd7-466ccfaa961f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador\AlumnoSeccion_control">
+      <UniqueIdentifier>{882517e5-ec12-4d39-a003-4c9da19741f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador\Curso_control">
+      <UniqueIdentifier>{f19a2116-8522-4466-af9e-7f9b12e97d69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositorio\Alumno_repo">
+      <UniqueIdentifier>{4921fa62-650e-46eb-a3ad-a5b07d79faf8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositorio\AlumnoCurso_repo">
+      <UniqueIdentifier>{c72a8ab6-279d-49fd-be83-bc9fbf6ddded}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositorio\AlumnoSeccion_repo">
+      <UniqueIdentifier>{b993bd05-c181-4b33-b099-7d7b4a32d1f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositorio\Curso_repo">
+      <UniqueIdentifier>{af9a3cc9-77b3-4ddf-a302-ae97e6fd3435}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositorio\Seccion_repo">
+      <UniqueIdentifier>{c664313c-b5a7-43f4-8ee6-acf364e4e466}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista\Alumno_vista">
+      <UniqueIdentifier>{c272ee82-c842-4b81-a05d-c41f04c83029}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista\AlumnoCurso_vista">
+      <UniqueIdentifier>{264c6332-7c19-4778-bd14-135605f02bbe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista\AlumnoSeccion_vista">
+      <UniqueIdentifier>{acab6c81-7d6e-4221-9b5c-05e2b5947c85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista\Curso_vista">
+      <UniqueIdentifier>{273eef36-5a52-4897-a2ae-9a7fa9bd70b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista\Seccion_vista">
+      <UniqueIdentifier>{1922bae2-1d68-486d-a7f1-586c48d8f5c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista\Menus">
+      <UniqueIdentifier>{72d752a4-a154-464b-b363-194c6a405266}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador\Seccion_control">
+      <UniqueIdentifier>{3588a54d-d9c7-43eb-a099-8fded0116b00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils">
+      <UniqueIdentifier>{8b270cc9-10a3-4ed1-8b9d-60cf937bcb40}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Universidad_BD.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Conexion.cpp">
+      <Filter>db</Filter>
+    </ClCompile>
+    <ClCompile Include="Alumno_control.cpp">
+      <Filter>Controlador\Alumno_control</Filter>
+    </ClCompile>
+    <ClCompile Include="AlumnoCurso_control.cpp">
+      <Filter>Controlador\AlumnoCurso_control</Filter>
+    </ClCompile>
+    <ClCompile Include="AlumnoSeccion_control.cpp">
+      <Filter>Controlador\AlumnoSeccion_control</Filter>
+    </ClCompile>
+    <ClCompile Include="Curso_control.cpp">
+      <Filter>Controlador\Curso_control</Filter>
+    </ClCompile>
+    <ClCompile Include="Alumno_repo.cpp">
+      <Filter>Repositorio\Alumno_repo</Filter>
+    </ClCompile>
+    <ClCompile Include="AlumnoCurso_repo.cpp">
+      <Filter>Repositorio\AlumnoCurso_repo</Filter>
+    </ClCompile>
+    <ClCompile Include="AlumnoSeccion_repo.cpp">
+      <Filter>Repositorio\AlumnoSeccion_repo</Filter>
+    </ClCompile>
+    <ClCompile Include="Curso_repo.cpp">
+      <Filter>Repositorio\Curso_repo</Filter>
+    </ClCompile>
+    <ClCompile Include="Seccion_repo.cpp">
+      <Filter>Repositorio\Seccion_repo</Filter>
+    </ClCompile>
+    <ClCompile Include="Alumno_vista.cpp">
+      <Filter>Vista\Alumno_vista</Filter>
+    </ClCompile>
+    <ClCompile Include="AlumnoCurso_vista.cpp">
+      <Filter>Vista\AlumnoCurso_vista</Filter>
+    </ClCompile>
+    <ClCompile Include="AlumnoSeccion_vista.cpp">
+      <Filter>Vista\AlumnoSeccion_vista</Filter>
+    </ClCompile>
+    <ClCompile Include="Curso_vista.cpp">
+      <Filter>Vista\Curso_vista</Filter>
+    </ClCompile>
+    <ClCompile Include="Seccion vista.cpp">
+      <Filter>Vista\Seccion_vista</Filter>
+    </ClCompile>
+    <ClCompile Include="Menus.cpp">
+      <Filter>Vista\Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Seccion_control.cpp">
+      <Filter>Controlador\Seccion_control</Filter>
+    </ClCompile>
+    <ClCompile Include="utiles.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Conexion.h">
+      <Filter>db</Filter>
+    </ClInclude>
+    <ClInclude Include="Alumno.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="Curso.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="Seccion.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="Alumno_Curso.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="Alumno_Seccion.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="Alumno_control.h">
+      <Filter>Controlador\Alumno_control</Filter>
+    </ClInclude>
+    <ClInclude Include="AlumnoCurso_control.h">
+      <Filter>Controlador\AlumnoCurso_control</Filter>
+    </ClInclude>
+    <ClInclude Include="AlumnoSeccion_control.h">
+      <Filter>Controlador\AlumnoSeccion_control</Filter>
+    </ClInclude>
+    <ClInclude Include="Curso_control.h">
+      <Filter>Controlador\Curso_control</Filter>
+    </ClInclude>
+    <ClInclude Include="Alumno_repo.h">
+      <Filter>Repositorio\Alumno_repo</Filter>
+    </ClInclude>
+    <ClInclude Include="AlumnoCurso_repo.h">
+      <Filter>Repositorio\AlumnoCurso_repo</Filter>
+    </ClInclude>
+    <ClInclude Include="AlumnoSeccion_repo.h">
+      <Filter>Repositorio\AlumnoSeccion_repo</Filter>
+    </ClInclude>
+    <ClInclude Include="Curso_repo.h">
+      <Filter>Repositorio\Curso_repo</Filter>
+    </ClInclude>
+    <ClInclude Include="Seccion_repo.h">
+      <Filter>Repositorio\Seccion_repo</Filter>
+    </ClInclude>
+    <ClInclude Include="Alumno_vista.h">
+      <Filter>Vista\Alumno_vista</Filter>
+    </ClInclude>
+    <ClInclude Include="AlumnoCurso_vista.h">
+      <Filter>Vista\AlumnoCurso_vista</Filter>
+    </ClInclude>
+    <ClInclude Include="AlumnoSeccion_vista.h">
+      <Filter>Vista\AlumnoSeccion_vista</Filter>
+    </ClInclude>
+    <ClInclude Include="Curso_vista.h">
+      <Filter>Vista\Curso_vista</Filter>
+    </ClInclude>
+    <ClInclude Include="Seccion_vista.h">
+      <Filter>Vista\Seccion_vista</Filter>
+    </ClInclude>
+    <ClInclude Include="Menus.h">
+      <Filter>Vista\Menus</Filter>
+    </ClInclude>
+    <ClInclude Include="Seccion_control.h">
+      <Filter>Controlador\Seccion_control</Filter>
+    </ClInclude>
+    <ClInclude Include="utiles.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

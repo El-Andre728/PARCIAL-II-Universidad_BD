@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Universidad_BD.vcxproj" Id="edc2699e-59ce-40e8-a45c-0bb602ed79a1" />
+</Solution>
